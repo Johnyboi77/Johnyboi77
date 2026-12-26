@@ -1,5 +1,3 @@
-# Jonas Frey
-
 Software architect from Germany, coding for four years.
 
 - **[FreyOne](https://frey-one.com)**: booking platform for local services. I design, develop and operate it, including the API and the internal admin tool.
