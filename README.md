@@ -1,7 +1,7 @@
 Software architect from Germany, coding for four years.
 
 - **[FreyOne](https://frey-one.com)**: booking platform for local services. I design, develop and operate it, including the API and the internal admin tool.
-- **Frey Systems(https://frey-systems.com)**: websites, internal tools and servers for clubs and small companies.
+- **[Frey Systems](https://frey-systems.com)**: websites, internal tools and servers for clubs and small companies.
 
 ### Open source, in progress
 
