@@ -1,12 +1,12 @@
 Software architect from Germany, coding for four years.
 
-    FreyOne: booking platform for local services. I design, develop and operate it, including the API and the internal admin tool.
-    Frey Systems: websites, internal tools and servers for clubs and small companies.
+- **[FreyOne](https://frey-one.com)**: booking platform for local services. I design, develop and operate it, including the API and the internal admin tool.
+- **Frey Systems**: websites, internal tools and servers for clubs and small companies.
 
-Open source
+### Open source, in progress
 
-    Captain Drift: a space game where you train your own autopilot.
-    Learning game: name and idea still open.
-    Raspberry Pi course: five steps from a blinking LED to a study assistant.
+- **Captain Drift**: a space game where you train your own autopilot.
+- **Study Assistant**: a study timer for the Raspberry Pi with air quality and step count.
 
 TypeScript · Go · Next.js · PostgreSQL · Docker · Linux
+
