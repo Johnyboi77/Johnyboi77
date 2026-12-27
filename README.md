@@ -6,7 +6,7 @@
 ## Open source, in progress
 
 - **[Captain Drift](https://byfrey.github.io/captain-drift/)**: a space game where you train your own autopilot.
-- **Study Assistant**: a study timer for the Raspberry Pi with air quality and step count.
+- **[Study Assistant](https://github.com/byfrey/study-assistant)**: a study timer for the Raspberry Pi with air quality and step count.
 
 # TypeScript · Go · Next.js · PostgreSQL · Docker · Linux
 
