@@ -5,7 +5,7 @@ Software architect from Germany, coding for four years.
 
 ### Open source, in progress
 
-- **Captain Drift**: a space game where you train your own autopilot.
+- **[Captain Drift](https://byfrey.github.io/captain-drift/)**: a space game where you train your own autopilot.
 - **Study Assistant**: a study timer for the Raspberry Pi with air quality and step count.
 
 TypeScript · Go · Next.js · PostgreSQL · Docker · Linux
